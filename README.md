@@ -237,7 +237,7 @@ uv run ruff check .
 uv run ruff format --check .
 ```
 
-**What has been checked.** On Linux, without Docker: PostgreSQL 18.7 with pgvector 0.8.1, the real embedding model, 39 tests, the API and both commands. **The Docker image and Compose file were not run.** pgvector 0.8.6, macOS and Windows were not tried.
+**What has been checked.** On Linux, without Docker: PostgreSQL 18.7 with pgvector 0.8.1, the real embedding model, 39 tests, the API and both commands. With `docker compose up`, also on Linux: pgvector 0.8.6, the same search results and the same counts on the 110 questions, and loading a text file. macOS and Windows were not tried.
 
 ## Project layout
 
