@@ -6,6 +6,8 @@ Hybrid search in PostgreSQL with pgvector: search by meaning and by exact words 
 
 It needs no API key. The first start downloads a local embedding model (the download measured 67 MB).
 
+Need the full application? See [RAG starter kits](https://www.boilershelf.com/store/rag-starter-kits?utm_source=github&utm_medium=readme&utm_campaign=pgvector-hybrid-search-starter).
+
 ## Example: vector, keyword and hybrid results
 
 A real run on the sample texts. `GET /api/v1/compare?query=E-4120` shows the top 3 of each search. Shown here as ids and text:
@@ -209,6 +211,8 @@ The database user needs the right to run `CREATE EXTENSION vector`, or the exten
 
 ## Run without Docker
 
+On an Intel Mac use the Docker quick start instead: `onnxruntime`, which the embedder needs, has no current build for it.
+
 Needs Python 3.12 or newer and a PostgreSQL with [pgvector](https://github.com/pgvector/pgvector). Set `DATABASE_URL` if yours differs from the default.
 
 ```bash
@@ -260,6 +264,16 @@ Uploading or splitting your own documents, answers written by a model, separate 
 ## Taking it further
 
 To use this for real you would add: loading and splitting your own documents, a separate exact field for codes and part numbers, a rule for "nothing fits", and a question set from your own users to measure with.
+
+## Free kit or full kit
+
+| | This free kit | [RAG starter kits](https://www.boilershelf.com/store/rag-starter-kits?utm_source=github&utm_medium=readme&utm_campaign=pgvector-hybrid-search-starter) |
+|---|---|---|
+| What it is | A small backend that shows one search query | Complete applications for retrieval-augmented generation, delivered as source code you host |
+| Your documents | Short texts you load as JSON | Document ingestion |
+| Interface | API only | A chat interface that answers from your own documents |
+
+The full kit column comes from the category page. Each kit differs.
 
 ## FAQ
 
