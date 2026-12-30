@@ -1,0 +1,214 @@
+[
+ {
+  "source": "returns.txt",
+  "content": "You can send an item back within 30 days of delivery. We refund the purchase price to the original payment method."
+ },
+ {
+  "source": "returns.txt",
+  "content": "Opened software cannot be returned unless the disc is damaged."
+ },
+ {
+  "source": "delivery.txt",
+  "content": "Standard delivery takes 3 to 5 working days. Express delivery arrives the next working day."
+ },
+ {
+  "source": "delivery.txt",
+  "content": "Parcels to islands may need two extra days."
+ },
+ {
+  "source": "warranty.txt",
+  "content": "The warranty covers manufacturing defects for two years. It does not cover damage caused by water."
+ },
+ {
+  "source": "warranty.txt",
+  "content": "To make a claim, keep the receipt and describe the fault."
+ },
+ {
+  "source": "care.txt",
+  "content": "Clean the screen with a dry, soft cloth. Do not use alcohol or glass cleaner."
+ },
+ {
+  "source": "care.txt",
+  "content": "Store the device between 5 and 30 degrees. Charge the battery once a month when it is not in use."
+ },
+ {
+  "source": "contact.txt",
+  "content": "Support answers by email from Monday to Friday, 9:00 to 17:00."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement strap ST-202 fits models made before 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement strap ST-220 fits models made after 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement strap ST-212 fits the travel model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement strap ST-221 fits the kids model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement strap ST-122 fits the first model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement strap ST-200 fits the pro model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement cable CB-202 fits models made before 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement cable CB-220 fits models made after 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement cable CB-212 fits the travel model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement cable CB-221 fits the kids model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement cable CB-122 fits the first model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement cable CB-200 fits the pro model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement filter FL-202 fits models made before 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement filter FL-220 fits models made after 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement filter FL-212 fits the travel model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement filter FL-221 fits the kids model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement filter FL-122 fits the first model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement filter FL-200 fits the pro model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement sensor SN-202 fits models made before 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement sensor SN-220 fits models made after 2023."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement sensor SN-212 fits the travel model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement sensor SN-221 fits the kids model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement sensor SN-122 fits the first model."
+ },
+ {
+  "source": "parts.txt",
+  "content": "Replacement sensor SN-200 fits the pro model."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4012: the base station is out of range."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4021: the battery is too cold to charge."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4102: the firmware update did not finish."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4120: the clock is not set."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4201: the storage is full."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4210: the sensor is dirty."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4112: the door is open."
+ },
+ {
+  "source": "errors.txt",
+  "content": "Error E-4121: the cable is loose."
+ },
+ {
+  "source": "guides.txt",
+  "content": "If the app shows E-4012 after you have moved furniture or a router, the path to the base station is probably blocked. Place the base station in an open spot, away from metal shelves and thick walls, then restart both devices."
+ },
+ {
+  "source": "guides.txt",
+  "content": "E-4021 often appears in winter, when the device has been left in a car or a cold hallway. Bring it indoors, wait about an hour until it reaches room temperature, and only then connect the charger again."
+ },
+ {
+  "source": "guides.txt",
+  "content": "After you replace the battery, the screen may show E-4120. Open Settings, choose Date and time, and switch on automatic time. The message disappears once the clock has been set."
+ },
+ {
+  "source": "guides.txt",
+  "content": "When an update stops with E-4102, keep the device on the charger and close to your router. Open the app, choose About, and start the update again. Do not switch the device off while the progress bar is moving."
+ },
+ {
+  "source": "guides.txt",
+  "content": "Old recordings take up most of the space. If you see E-4201, open the app, select the recordings you no longer need and delete them, or copy them to your computer first."
+ },
+ {
+  "source": "guides.txt",
+  "content": "A dusty lens or a sticker left on the housing can trigger E-4210. Wipe the sensor window gently with a soft brush or a dry cloth and remove any protective film."
+ },
+ {
+  "source": "policy.txt",
+  "content": "Refunds are usually visible on your statement within five to ten days after we receive the parcel. The exact time depends on your bank. We send you an email on the day the money leaves our account."
+ },
+ {
+  "source": "policy.txt",
+  "content": "If your parcel arrives with a crushed box or a broken item, take a photo before you throw the packaging away and write to us within 48 hours. We will send a replacement at no cost to you."
+ },
+ {
+  "source": "policy.txt",
+  "content": "You can change the delivery address as long as the parcel has not left our warehouse. After that, contact the courier with your tracking number."
+ },
+ {
+  "source": "manual.txt",
+  "content": "Before the first use, charge the device for three hours. Then install the app, create an account and hold the button on the back for five seconds until the light blinks blue."
+ },
+ {
+  "source": "manual.txt",
+  "content": "The battery lasts about a week with normal use. Bright screen settings and frequent notifications shorten this time considerably."
+ },
+ {
+  "source": "manual.txt",
+  "content": "To reset the device to factory settings, hold the side button and the back button together for ten seconds. All stored data is erased."
+ }
+]

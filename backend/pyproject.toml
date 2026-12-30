@@ -1,0 +1,38 @@
+[project]
+name = "pgvector-hybrid-search-starter-backend"
+version = "0.1.0"
+description = "Vector and full-text search combined in one PostgreSQL query with pgvector, as a LangChain retriever behind FastAPI."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "langchain-core",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "fastembed",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio", "httpx", "ruff"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+# FastAPI declares dependencies as Depends(...) defaults.
+ignore = ["B008"]
+
+# For plain pip: without this, setuptools refuses a folder with several top-level packages.
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

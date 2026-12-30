@@ -1,0 +1,552 @@
+[
+ {
+  "group": "code only",
+  "question": "ST-202",
+  "expected_text": "Replacement strap ST-202 fits"
+ },
+ {
+  "group": "code only",
+  "question": "ST-220",
+  "expected_text": "Replacement strap ST-220 fits"
+ },
+ {
+  "group": "code only",
+  "question": "ST-212",
+  "expected_text": "Replacement strap ST-212 fits"
+ },
+ {
+  "group": "code only",
+  "question": "ST-221",
+  "expected_text": "Replacement strap ST-221 fits"
+ },
+ {
+  "group": "code only",
+  "question": "ST-122",
+  "expected_text": "Replacement strap ST-122 fits"
+ },
+ {
+  "group": "code only",
+  "question": "ST-200",
+  "expected_text": "Replacement strap ST-200 fits"
+ },
+ {
+  "group": "code only",
+  "question": "CB-202",
+  "expected_text": "Replacement cable CB-202 fits"
+ },
+ {
+  "group": "code only",
+  "question": "CB-220",
+  "expected_text": "Replacement cable CB-220 fits"
+ },
+ {
+  "group": "code only",
+  "question": "CB-212",
+  "expected_text": "Replacement cable CB-212 fits"
+ },
+ {
+  "group": "code only",
+  "question": "CB-221",
+  "expected_text": "Replacement cable CB-221 fits"
+ },
+ {
+  "group": "code only",
+  "question": "CB-122",
+  "expected_text": "Replacement cable CB-122 fits"
+ },
+ {
+  "group": "code only",
+  "question": "CB-200",
+  "expected_text": "Replacement cable CB-200 fits"
+ },
+ {
+  "group": "code only",
+  "question": "FL-202",
+  "expected_text": "Replacement filter FL-202 fits"
+ },
+ {
+  "group": "code only",
+  "question": "FL-220",
+  "expected_text": "Replacement filter FL-220 fits"
+ },
+ {
+  "group": "code only",
+  "question": "FL-212",
+  "expected_text": "Replacement filter FL-212 fits"
+ },
+ {
+  "group": "code only",
+  "question": "FL-221",
+  "expected_text": "Replacement filter FL-221 fits"
+ },
+ {
+  "group": "code only",
+  "question": "FL-122",
+  "expected_text": "Replacement filter FL-122 fits"
+ },
+ {
+  "group": "code only",
+  "question": "FL-200",
+  "expected_text": "Replacement filter FL-200 fits"
+ },
+ {
+  "group": "code only",
+  "question": "SN-202",
+  "expected_text": "Replacement sensor SN-202 fits"
+ },
+ {
+  "group": "code only",
+  "question": "SN-220",
+  "expected_text": "Replacement sensor SN-220 fits"
+ },
+ {
+  "group": "code only",
+  "question": "SN-212",
+  "expected_text": "Replacement sensor SN-212 fits"
+ },
+ {
+  "group": "code only",
+  "question": "SN-221",
+  "expected_text": "Replacement sensor SN-221 fits"
+ },
+ {
+  "group": "code only",
+  "question": "SN-122",
+  "expected_text": "Replacement sensor SN-122 fits"
+ },
+ {
+  "group": "code only",
+  "question": "SN-200",
+  "expected_text": "Replacement sensor SN-200 fits"
+ },
+ {
+  "group": "code only",
+  "question": "E-4012",
+  "expected_text": "Error E-4012:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4021",
+  "expected_text": "Error E-4021:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4102",
+  "expected_text": "Error E-4102:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4120",
+  "expected_text": "Error E-4120:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4201",
+  "expected_text": "Error E-4201:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4210",
+  "expected_text": "Error E-4210:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4112",
+  "expected_text": "Error E-4112:"
+ },
+ {
+  "group": "code only",
+  "question": "E-4121",
+  "expected_text": "Error E-4121:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4012 mean?",
+  "expected_text": "Error E-4012:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4021 mean?",
+  "expected_text": "Error E-4021:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4102 mean?",
+  "expected_text": "Error E-4102:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4120 mean?",
+  "expected_text": "Error E-4120:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4201 mean?",
+  "expected_text": "Error E-4201:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4210 mean?",
+  "expected_text": "Error E-4210:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4112 mean?",
+  "expected_text": "Error E-4112:"
+ },
+ {
+  "group": "question with a code",
+  "question": "What does E-4121 mean?",
+  "expected_text": "Error E-4121:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4012, what should I do?",
+  "expected_text": "Error E-4012:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4021, what should I do?",
+  "expected_text": "Error E-4021:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4102, what should I do?",
+  "expected_text": "Error E-4102:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4120, what should I do?",
+  "expected_text": "Error E-4120:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4201, what should I do?",
+  "expected_text": "Error E-4201:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4210, what should I do?",
+  "expected_text": "Error E-4210:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4112, what should I do?",
+  "expected_text": "Error E-4112:"
+ },
+ {
+  "group": "question with a code",
+  "question": "The screen shows error E-4121, what should I do?",
+  "expected_text": "Error E-4121:"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the strap ST-202 fit?",
+  "expected_text": "Replacement strap ST-202 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the strap ST-220 fit?",
+  "expected_text": "Replacement strap ST-220 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the strap ST-212 fit?",
+  "expected_text": "Replacement strap ST-212 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the strap ST-221 fit?",
+  "expected_text": "Replacement strap ST-221 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the strap ST-122 fit?",
+  "expected_text": "Replacement strap ST-122 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the strap ST-200 fit?",
+  "expected_text": "Replacement strap ST-200 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the cable CB-202 fit?",
+  "expected_text": "Replacement cable CB-202 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the cable CB-220 fit?",
+  "expected_text": "Replacement cable CB-220 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the cable CB-212 fit?",
+  "expected_text": "Replacement cable CB-212 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the cable CB-221 fit?",
+  "expected_text": "Replacement cable CB-221 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the cable CB-122 fit?",
+  "expected_text": "Replacement cable CB-122 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the cable CB-200 fit?",
+  "expected_text": "Replacement cable CB-200 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the filter FL-202 fit?",
+  "expected_text": "Replacement filter FL-202 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the filter FL-220 fit?",
+  "expected_text": "Replacement filter FL-220 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the filter FL-212 fit?",
+  "expected_text": "Replacement filter FL-212 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the filter FL-221 fit?",
+  "expected_text": "Replacement filter FL-221 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the filter FL-122 fit?",
+  "expected_text": "Replacement filter FL-122 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the filter FL-200 fit?",
+  "expected_text": "Replacement filter FL-200 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the sensor SN-202 fit?",
+  "expected_text": "Replacement sensor SN-202 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the sensor SN-220 fit?",
+  "expected_text": "Replacement sensor SN-220 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the sensor SN-212 fit?",
+  "expected_text": "Replacement sensor SN-212 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the sensor SN-221 fit?",
+  "expected_text": "Replacement sensor SN-221 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the sensor SN-122 fit?",
+  "expected_text": "Replacement sensor SN-122 fits"
+ },
+ {
+  "group": "question with a code",
+  "question": "Which models does the sensor SN-200 fit?",
+  "expected_text": "Replacement sensor SN-200 fits"
+ },
+ {
+  "group": "plain question",
+  "question": "Can I get my money back?",
+  "expected_text": "send an item back"
+ },
+ {
+  "group": "plain question",
+  "question": "How do I wipe the display?",
+  "expected_text": "Clean the screen"
+ },
+ {
+  "group": "plain question",
+  "question": "Does it survive the pool?",
+  "expected_text": "damage caused by water"
+ },
+ {
+  "group": "plain question",
+  "question": "How long until my order arrives?",
+  "expected_text": "Standard delivery"
+ },
+ {
+  "group": "plain question",
+  "question": "When can I reach a person?",
+  "expected_text": "Support answers"
+ },
+ {
+  "group": "plain question",
+  "question": "How should I keep it over the winter?",
+  "expected_text": "Store the device"
+ },
+ {
+  "group": "plain question",
+  "question": "Is a broken part covered?",
+  "expected_text": "manufacturing defects"
+ },
+ {
+  "group": "plain question",
+  "question": "What do I need to claim?",
+  "expected_text": "keep the receipt"
+ },
+ {
+  "group": "plain question",
+  "question": "Can I return a program I opened?",
+  "expected_text": "Opened software"
+ },
+ {
+  "group": "plain question",
+  "question": "How often should I charge it if I do not use it?",
+  "expected_text": "Store the device"
+ },
+ {
+  "group": "plain question",
+  "question": "I need it tomorrow",
+  "expected_text": "Express delivery"
+ },
+ {
+  "group": "plain question",
+  "question": "Do you deliver to an island?",
+  "expected_text": "islands"
+ },
+ {
+  "group": "longer texts",
+  "question": "I moved my router and now the connection is gone",
+  "expected_text": "moved furniture or a router"
+ },
+ {
+  "group": "longer texts",
+  "question": "How do I fix E-4021 in winter?",
+  "expected_text": "left in a car"
+ },
+ {
+  "group": "longer texts",
+  "question": "I changed the battery and now E-4120 shows up",
+  "expected_text": "After you replace the battery"
+ },
+ {
+  "group": "longer texts",
+  "question": "The update stopped with E-4102, how do I restart it?",
+  "expected_text": "start the update again"
+ },
+ {
+  "group": "longer texts",
+  "question": "How can I free space when I see E-4201?",
+  "expected_text": "Old recordings"
+ },
+ {
+  "group": "longer texts",
+  "question": "How do I clean the sensor window for E-4210?",
+  "expected_text": "dusty lens"
+ },
+ {
+  "group": "longer texts",
+  "question": "When will the refund show on my bank statement?",
+  "expected_text": "visible on your statement"
+ },
+ {
+  "group": "longer texts",
+  "question": "My box arrived damaged",
+  "expected_text": "crushed box"
+ },
+ {
+  "group": "longer texts",
+  "question": "Can I send it to a different address?",
+  "expected_text": "change the delivery address"
+ },
+ {
+  "group": "longer texts",
+  "question": "How do I set it up the first time?",
+  "expected_text": "Before the first use"
+ },
+ {
+  "group": "longer texts",
+  "question": "How long does one charge last?",
+  "expected_text": "lasts about a week"
+ },
+ {
+  "group": "longer texts",
+  "question": "How do I erase everything on it?",
+  "expected_text": "factory settings"
+ },
+ {
+  "group": "code typed differently",
+  "question": "E4012",
+  "expected_text": "Error E-4012:"
+ },
+ {
+  "group": "code typed differently",
+  "question": "E4021",
+  "expected_text": "Error E-4021:"
+ },
+ {
+  "group": "code typed differently",
+  "question": "e 4102",
+  "expected_text": "Error E-4102:"
+ },
+ {
+  "group": "code typed differently",
+  "question": "E 4120",
+  "expected_text": "Error E-4120:"
+ },
+ {
+  "group": "code typed differently",
+  "question": "error 4201",
+  "expected_text": "Error E-4201:"
+ },
+ {
+  "group": "code typed differently",
+  "question": "4210",
+  "expected_text": "Error E-4210:"
+ },
+ {
+  "group": "code typed differently",
+  "question": "ST202",
+  "expected_text": "strap ST-202 fits"
+ },
+ {
+  "group": "code typed differently",
+  "question": "cb-220",
+  "expected_text": "cable CB-220 fits"
+ },
+ {
+  "group": "code typed differently",
+  "question": "FL 212",
+  "expected_text": "filter FL-212 fits"
+ },
+ {
+  "group": "code typed differently",
+  "question": "sn221",
+  "expected_text": "sensor SN-221 fits"
+ },
+ {
+  "group": "plain question",
+  "question": "The thing is frozen solid and will not charge",
+  "expected_text": "battery is too cold"
+ },
+ {
+  "group": "plain question",
+  "question": "There is no room left to save anything",
+  "expected_text": "storage is full"
+ },
+ {
+  "group": "plain question",
+  "question": "What hours is your help desk open?",
+  "expected_text": "Support answers"
+ },
+ {
+  "group": "plain question",
+  "question": "Can I use window cleaner on it?",
+  "expected_text": "Clean the screen"
+ }
+]
